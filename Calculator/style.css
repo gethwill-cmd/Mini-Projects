@@ -1,0 +1,184 @@
+html{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+    background-color: #1c1c1c;
+}
+
+#webpage_icon {
+    margin-right: 30px;
+    padding: 0px;
+    width: 60px;
+    height: 60px;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin: 0px;
+    padding: 0px;
+    background-color: #292929;
+    gap: 40px;
+}
+
+.option button {
+    color: white;
+    background-color: #635c5c;
+    border: 1px solid #3b3a3a;
+    border-radius: 4%;
+    transition: all 300ms;
+}
+
+.option button:hover {
+    background-color: #ae8e1b;
+    transform: scale(.95);
+}
+
+.option button:active {
+    background-color: #4a3d0c;
+    transform: scale(.85);
+}
+
+
+
+.outside-box {
+    margin: 100px auto;
+    width: 100%;
+    height: fit-content;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    scale: 1.45;
+}
+
+.calculator-body {
+    background: linear-gradient(to bottom, #343131, #464545);
+    width: fit-content;
+    height: fit-content;
+    margin: 5px auto;
+    border: 2px solid #424242;
+}
+
+.btn {
+    transition: all 250ms;
+}
+
+.btn:active {
+    scale: 0.7;
+}
+
+#btn-num {
+    height: 28px;
+    width: 28px;
+    background-color: #424242;
+    border: 2px #1a1919 solid;
+    border-radius: 10%;
+    
+    /* font properties */
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 300;
+    font-size: 14px;
+}
+
+#btn-op {
+    height: 28px;
+    width: 28px;
+    background-color: #846819;
+    border: 2px #1a1919 solid;
+    border-radius: 10%;
+    
+    /* font properties */
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    font-size: 16px; 
+}
+
+
+#btn-special {
+    height: 28px;
+    width: 28px;
+    background-color: #846819;
+    border: 2px #1a1919 solid;
+    border-radius: 10%;
+    
+    /* font properties */
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    font-size: 11px; 
+}
+
+#btn-enter {
+    height: 28px;
+    width: 28px;
+    background-color: #846819;
+    border: 2px #1a1919 solid;
+    border-radius: 10%;
+    
+    /* font properties */
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 800;
+    font-size: 16px; 
+}
+
+#spacer {
+    display: inline-flex;
+    height: 18px;
+    width: 60px;
+    background-color: #424242;
+    border: 2px #1a1919 solid;
+}
+
+#btn:hover {
+    scale: 0.90;
+}
+
+#btn:active {
+    scale: 0.75;
+}
+
+.box-input {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 2rem;
+    width: 9rem;
+    background-color: #434041;
+    border: 2px solid #5c5a5a;
+    border-radius: 2%;
+}
+
+#user-input {
+    width: 8.7rem;
+    height: 1rem;
+    margin-bottom: 5px;
+    border: 2px solid #5c5a5a;
+    border-radius: 2%;
+    background-color: #454444;
+    outline: none;
+
+    /* font properties */
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 200;
+    transition: all 500ms;
+}
+
+#user-input:focus-within {
+    scale: 1.02;
+    background-color: #1e1d18;
+    border-color: #393830;
+}
+
+#input-box {
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 200;
+}
+

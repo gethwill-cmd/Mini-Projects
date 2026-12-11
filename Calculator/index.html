@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator Application</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-bar">
+            <img id="webpage_icon" src="Images/Calculator.png" alt="">
+            <div class="option">
+                <button>Home</button>
+            </div>
+            <div class="option">
+                <button>Settings</button>
+            </div>
+        </div>
+    </nav>
+    
+    <section class="outside-box">
+        <div class="calculator">
+            <div class="input-bar">
+            </div>
+            <div class="calculator-body">
+                <table>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <button class="btn" id="btn-special">⌫</button>
+                                <button class="btn" id="btn-special">AC</button>
+                                <button class="btn" id="btn-special">%</button>
+                                <button class="btn" id="btn-op">/</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button class="btn" id="btn-num">7</button>
+                                <button class="btn" id="btn-num">8</button>
+                                <button class="btn" id="btn-num">9</button>
+                                <button class="btn" id="btn-op">x</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button class="btn" id="btn-num">4</button>
+                                <button class="btn" id="btn-num">5</button>
+                                <button class="btn" id="btn-num">6</button>
+                                <button class="btn" id="btn-op">+</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button class="btn" id="btn-num">1</button>
+                                <button class="btn" id="btn-num">2</button>
+                                <button class="btn" id="btn-num">3</button>
+                                <button class="btn" id="btn-op">-</button> 
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <button class="btn" id="btn-enter">=</button>
+                                <button class="btn" id="btn-num">0</button>
+                                <div id="spacer"></div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <div class="user-input-box">
+            <input id="user-input" type='text'>
+        </div>
+        <div class="box-input">
+            <p id="input-box"></p>
+        </div>
+    </section>
+
+    <audio  id="mousepress" src="Audio/press.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>
